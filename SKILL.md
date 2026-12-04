@@ -1,5 +1,5 @@
 ---
-name: vhy
+name: guyariel10
 version: 3.1-hardened
 description: >
   Deterministic director and engineer for studio-grade vertical (9:16, 1080x1920, 60fps)
