@@ -8,7 +8,7 @@ description: >
   binary QA gate, and defense-in-depth security sandboxing (v3.1).
 ---
 
-# Cinema Motion Director (Engine + Art Direction + Defense-in-Depth)
+# guyariel10
 
 Follow every rule strictly. Never improvise shortcuts, never skip the QA gate, and never fall back to flat CSS slideshows.
 
